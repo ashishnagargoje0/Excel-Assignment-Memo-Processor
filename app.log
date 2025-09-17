@@ -1,0 +1,28 @@
+2025-09-17 17:47:08,069 - INFO - Starting Excel Assignment-Memo Processor Application
+2025-09-17 17:47:08,069 - INFO - ==================================================
+2025-09-17 17:47:08,069 - INFO - Features:
+2025-09-17 17:47:08,069 - INFO - - Advanced AI-powered matching algorithms
+2025-09-17 17:47:08,069 - INFO - - Real-time progress tracking
+2025-09-17 17:47:08,069 - INFO - - Modern glassmorphism UI design
+2025-09-17 17:47:08,069 - INFO - - Comprehensive error handling
+2025-09-17 17:47:08,069 - INFO - - Detailed logging and analytics
+2025-09-17 17:47:08,069 - INFO - ==================================================
+2025-09-17 17:47:08,079 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.204.235.146:5000
+2025-09-17 17:47:08,079 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-17 17:47:08,082 - INFO -  * Restarting with watchdog (inotify)
+2025-09-17 17:47:08,373 - INFO - Starting Excel Assignment-Memo Processor Application
+2025-09-17 17:47:08,373 - INFO - ==================================================
+2025-09-17 17:47:08,374 - INFO - Features:
+2025-09-17 17:47:08,374 - INFO - - Advanced AI-powered matching algorithms
+2025-09-17 17:47:08,374 - INFO - - Real-time progress tracking
+2025-09-17 17:47:08,374 - INFO - - Modern glassmorphism UI design
+2025-09-17 17:47:08,374 - INFO - - Comprehensive error handling
+2025-09-17 17:47:08,374 - INFO - - Detailed logging and analytics
+2025-09-17 17:47:08,374 - INFO - ==================================================
+2025-09-17 17:47:08,380 - WARNING -  * Debugger is active!
+2025-09-17 17:47:08,381 - INFO -  * Debugger PIN: 100-400-212
+2025-09-17 17:48:15,754 - INFO - 127.0.0.1 - - [17/Sep/2025 17:48:15] "GET / HTTP/1.1" 200 -
+2025-09-17 17:48:15,777 - INFO - 127.0.0.1 - - [17/Sep/2025 17:48:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
